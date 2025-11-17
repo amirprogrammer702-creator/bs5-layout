@@ -1,0 +1,39 @@
+header {
+  background-color: #ffff00;
+  color: #212529;
+}
+header p {
+  text-align: center;
+  font-weight: bolder;
+}
+
+section.p-2 {
+  background-color: #1abc9c;
+  font-size: 1.25rem;
+  --bs-text-opacity: 1;
+  color: #f1f1f1;
+}
+
+aside {
+  background-color: #f1f1f1;
+}
+
+article {
+  background-color: #ffffff;
+}
+
+footer {
+  background-color: #f1f1f1;
+}
+footer p {
+  text-align: center;
+  color: #212529;
+  font-size: calc(1.325rem + 0.9vw);
+}
+
+* {
+  font-family: tahoma;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}/*# sourceMappingURL=main.css.map */
